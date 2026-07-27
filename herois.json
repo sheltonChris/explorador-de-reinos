@@ -1,6 +1,6 @@
 [
     {
-        "nome": "shelton",
+        "nome": "Mestre dos Magos",
         "classe": "mago",
         "atributos": {
             "Força": 3,
@@ -9,7 +9,7 @@
         }
     },
     {
-        "nome": "camila",
+        "nome": "Castiel",
         "classe": "anjo",
         "atributos": {
             "Força": 4,
@@ -18,7 +18,7 @@
         }
     },
     {
-        "nome": "elouise",
+        "nome": "D'Artagnan",
         "classe": "paladino",
         "atributos": {
             "Força": 5,
