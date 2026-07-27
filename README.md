@@ -12,7 +12,7 @@ ou criar seu próprio personagem na Forja de Heróis.
 
 Clone o repositório e execute os módulos:
 
-git clone (https://github.com/sheltonChris/explorador-de-reinos.git)
+git clone (https://github.com/sheltonChris/explorador-de-reinos.git) \n  
 cd explorador-de-reinos
 python yggdrasil.py   # Explorador dos nove reinos
 python storage.py     # Forja de personagens (criar ou ver heróis)
