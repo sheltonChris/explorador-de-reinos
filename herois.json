@@ -1,0 +1,29 @@
+[
+    {
+        "nome": "shelton",
+        "classe": "mago",
+        "atributos": {
+            "Força": 3,
+            "Sabedoria": 4,
+            "Carisma": 3
+        }
+    },
+    {
+        "nome": "camila",
+        "classe": "anjo",
+        "atributos": {
+            "Força": 4,
+            "Sabedoria": 3,
+            "Carisma": 3
+        }
+    },
+    {
+        "nome": "elouise",
+        "classe": "paladino",
+        "atributos": {
+            "Força": 5,
+            "Sabedoria": 2,
+            "Carisma": 3
+        }
+    }
+]
