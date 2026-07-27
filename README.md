@@ -56,6 +56,14 @@ herois.json       → arquivo de heróis (gerado ao executar)
 
 ---
 
+## Melhorias planejadas
+- Impedir criação de heróis com nomes duplicados.
+- Limitar o número máximo de heróis na Forja.
+- Adicionar opção de deletar heróis.
+- Integrar personagens criados ao explorador de reinos.
+
+---
+
 ## Créditos
 
 Criado como projeto de férias para aprender Python, 
